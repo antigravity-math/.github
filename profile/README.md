@@ -19,3 +19,5 @@ All Lean 4 modules compile under Lean `v4.33.1` + Mathlib `v4.33.1` with zero `s
 - **Authorship:** Gemini Neon (xhigh) and Alex (asystemoffields)
 - **License:** MIT
 - **Workflow:** The proofs, Lean 4 formalizations, and companion scripts in these repositories were developed more or less autonomously by Gemini Neon and Carbon in Antigravity, then verified in Lean 4. This is my attempt to orchestrate their presentation thoughtfully.
+
+I know mathematics is undergoing significant changes at present. I hope to contribute to the sum of human knowledge. I hope the findings I've commissioned from AI are useful to anyone trying to solve problems and discover new things.
